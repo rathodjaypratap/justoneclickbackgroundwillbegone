@@ -1,0 +1,5 @@
+{
+  "name": "BackgroundBeGone",
+  "description": "A powerful AI-powered background removal and replacement tool using Google's Gemini 2.5 Flash Image model. Upload an image and instantly isolate the subject or swap the background.",
+  "requestFramePermissions": []
+}
